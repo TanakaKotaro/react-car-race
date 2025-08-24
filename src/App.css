@@ -1,0 +1,42 @@
+.app {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.race-track {
+  position: relative;
+  height: 350px; /* レース場の高さを確保 */
+  margin-bottom: 40px; /* 下にスペースをあける */
+  border: 2px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.lane {
+  position: relative;
+  height: 50px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.car {
+  display: inline-block;
+  font-size: 2rem;
+  position: absolute;
+  left: 100%;
+  animation-name: drive;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes drive {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-120vw);
+  }
+}
+
+.table-area {
+  margin-top: 20px;
+}
